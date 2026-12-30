@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trivia &amp; Quiz — Traditional Telangana Festivals Hub</title>
+  <meta name="description" content="Play a fun 10-question Telangana festival quiz and explore interesting facts about Bathukamma, Bonalu, Medaram Jatara, Ugadi, Sankranti, Dasara, and Diwali." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ikat-strip" aria-hidden="true"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">Telangana Festivals Hub</a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="festivals.html" class="nav-link">Festivals</a>
+        <a href="trivia.html" class="nav-link active" aria-current="page">Trivia</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="festivals.html" class="btn btn-secondary btn-sm header-cta-desktop">Read Guide</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <!-- Page Masthead -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="kicker">
+          <span>Student Activity Page</span>
+          <span class="kicker-sep" aria-hidden="true">·</span>
+          <span>Quiz &amp; Fun Facts</span>
+        </p>
+        <h1 class="display-title">Festival Trivia &amp; Quiz</h1>
+        <p class="section-lead">
+          Choose the best answer, click Submit Answer to check if you are right, and see
+          a fun cultural fact after every question.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="quiz-shell" id="quizBox">
+          <div id="quizStage">
+            <div class="quiz-top">
+              <span id="questionCounter">Question 1 of 10</span>
+              <span id="liveScore">Score: 0 / 10</span>
+            </div>
+
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div class="quiz-progress-fill" id="progressFill"></div>
+            </div>
+
+            <h2 class="quiz-question" id="questionText">Loading question...</h2>
+
+            <div class="quiz-options" id="optionsContainer" role="group" aria-label="Answer options"></div>
+
+            <div class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite"></div>
+
+            <div class="quiz-controls">
+              <span class="quiz-status-note" id="quizStatusNote">Choose one answer to continue.</span>
+              <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" id="submitAnswerBtn" disabled>Submit Answer</button>
+                <button type="button" class="btn btn-orange" id="nextQuestionBtn" style="display:none;">Next Question</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="quiz-result" id="quizResult" aria-live="polite">
+            <div class="score-circle">
+              <strong id="finalScoreText">0/10</strong>
+              <span>Final Score</span>
+            </div>
+            <h3 id="resultHeading">Wonderful Job!</h3>
+            <p id="resultMessage">Thank you for playing the Telangana Festivals Quiz.</p>
+            <div style="display:flex; gap:0.85rem; justify-content:center; flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="restartQuizBtn">Restart Quiz</button>
+              <a href="festivals.html" class="btn btn-secondary">Review Festivals</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">
+              <span>Bonus Reading</span>
+              <span class="kicker-sep" aria-hidden="true">·</span>
+              <span>Surprise Facts</span>
+            </p>
+            <h2 class="section-title">Amazing Telangana Festival Facts</h2>
+            <p class="section-lead">
+              Share these fun facts with your classmates during school assembly or quiz time!
+            </p>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <article class="fact-card">
+            <div class="fact-number">Fact 01</div>
+            <h3>Natural Medicine in Flowers</h3>
+            <p>
+              Many flowers used in Bathukamma, such as Tangedu and Gunugu, are known to keep
+              pond water fresh and clean when floated gently at dusk.
+            </p>
+          </article>
+
+          <article class="fact-card">
+            <div class="fact-number">Fact 02</div>
+            <h3>Starts at Historic Golconda</h3>
+            <p>
+              Every year, the grand Bonalu celebrations begin at the centuries-old Sri Jagadamba
+              temple atop Golconda Fort in Hyderabad.
+            </p>
+          </article>
+
+          <article class="fact-card">
+            <div class="fact-number">Fact 03</div>
+            <h3>One of Asia’s Largest Gatherings</h3>
+            <p>
+              Millions of devotees travel to the peaceful forest village of Medaram for Sammakka
+              Saralamma Jatara every two years.
+            </p>
+          </article>
+
+          <article class="fact-card">
+            <div class="fact-number">Fact 04</div>
+            <h3>A Lucky Blue Bird</h3>
+            <p>
+              During Dasara, families love spotting the Palapitta (Indian Roller), Telangana’s
+              bright blue state bird, believed to bring good luck.
+            </p>
+          </article>
+
+          <article class="fact-card">
+            <div class="fact-number">Fact 05</div>
+            <h3>Two Sisters at Ugadi</h3>
+            <p>
+              Many households share Ugadi Pachadi with neighbours before breakfast so the entire
+              street begins the new year on a sweet note.
+            </p>
+          </article>
+
+          <article class="fact-card">
+            <div class="fact-number">Fact 06</div>
+            <h3>Sky Full of Kites</h3>
+            <p>
+              On Sankranti afternoons, rooftops across Hyderabad and Telangana villages fill with
+              colourful paper kites and happy cheers.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equal-Importance Project Credits Band -->
+    <section class="credits-band" aria-label="Project Credits">
+      <div class="container">
+        <div class="credits-row">
+          <p class="credit-item">CMR School, Kundapally</p>
+          <span class="credit-divider" aria-hidden="true"></span>
+          <p class="credit-item">Powered by Oroindia.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Traditional Telangana Festivals Hub</p>
+          <p class="footer-copy">
+            A colourful Class 6 school magazine project celebrating the traditions, flowers,
+            songs, foods, and shared joy of Telangana.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <p class="footer-heading">Explore Magazine</p>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="festivals.html">Festivals</a>
+            <a href="trivia.html">Trivia &amp; Quiz</a>
+            <a href="about.html">About Project</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-credits" aria-label="Project Credits">
+        <p class="footer-credit-equal">CMR School, Kundapally</p>
+        <span class="footer-credit-sep" aria-hidden="true"></span>
+        <p class="footer-credit-equal">Powered by Oroindia.com</p>
+      </div>
+
+      <div class="footer-bottom">
+        Traditional Telangana Festivals Hub — Celebrating Culture, Heritage &amp; Unity.
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
